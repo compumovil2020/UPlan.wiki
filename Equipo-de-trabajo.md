@@ -17,6 +17,7 @@ Nací en Bogotá el 28 de marzo de 1999.
 Tengo dos hermanos: mi hermano tiene una empresa de desarrollo web y mi hermana es diseñadora gráfica. 
 Estudie en el Liceo de Cervantes Norte en Bogotá.
 Me gradué en el 2016 del colegio y comencé en la Pontificia Universidad Javeriana. 
-Hablo español, inglés y francés.
+Hablo español, inglés, francés y recientemente inicie con el alemán.
 Actualmente voy en 8vo semestre de ingeniería de sistemas.
+Soy muy fan de la música y de los videojuegos. Toco guitarra y piano en mis tiempos libres.
 Tengo especial interés en el área de sistemas inteligentes y construcción de software.

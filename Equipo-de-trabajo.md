@@ -8,6 +8,7 @@ Nací en la ciudad de Bogotá el 25 de Marzo del 2000, ciudad en la cual tambié
 # Camilo Moreno
 # Brayan González
 ![Foto de perfil](https://github.com/Brayan-Gonzalez-1/Imagenes-Compumovil/blob/master/Foto%20de%20perfil.png)
+
 Nací en Bogotá el 25 de junio de 1999.
 Tengo dos hermanos: uno de mis hermanos trabaja en una empresa multinacional de logistica y mi otro hermano es un psicologo que trabaja en la Universidad Católica de Colombia.
 Actualmente estoy en el 8vo semestre de ingenieria de sistemas de la Pontificia Universidad Javeriana.

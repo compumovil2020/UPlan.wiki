@@ -4,6 +4,7 @@ Toda mi familia es proveniente de Boyacá siendo yo el único nacido en la capit
 Hoy en día soy estudiante estoy en octavo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana.
 Soy apasionado por la música, lo que llamarían como melomano, llevando un hobbie de productor musical por varios años siendo este uno de las razones por las cuales decidí estudiar ingeniería de sistemas, para poder descubrir que esta detrás de todo este software usado en el desarrollo de la producción de una canción. 
 # Juan Castañeda
+Nací en la ciudad de Bogotá el 25 de Marzo del 2000, ciudad en la cual también resido actualmente, vivo con mis padres y mi hermana. En cuento a mis estudios curse mi primaria y bachillerato en el Colegio San Viator en la ciudad de Bogotá y actualmente6me encuentro cursando octavo semestre de ingenieria de sistemas en la Pontificia Universidad Javeriana y quiero hace enfasis en los temas de redes y sistelas distribuidos tanto como en construcción de software, actualmente hablo español e inglés.
 # Camilo Moreno
 # Brayan González
 Naci en Bogotá el 25 de junio de 1999.

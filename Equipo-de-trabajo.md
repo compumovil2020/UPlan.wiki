@@ -7,6 +7,7 @@ Soy apasionado por la música, lo que llamarían como melomano, llevando un hobb
 # Juan Castañeda
 Nací en la ciudad de Bogotá el 25 de Marzo del 2000, ciudad en la cual también resido actualmente, vivo con mis padres y mi hermana. En cuento a mis estudios curse mi primaria y bachillerato en el Colegio San Viator en la ciudad de Bogotá y actualmente6me encuentro cursando octavo semestre de ingenieria de sistemas en la Pontificia Universidad Javeriana y quiero hace enfasis en los temas de redes y sistelas distribuidos tanto como en construcción de software, actualmente hablo español e inglés.
 # Camilo Moreno
+Hola soy Camilo Moreno nací el 13 de noviembre de 1997 soy estudiante de la Pontificia Universidad Javeriana voy en octavo semestre de ingeniería de sistemas. Vivo en Bogotá, practique algunos deportes en el colegio desde futbol, basquetbol, voleibol actualmente solo práctico voleibol en la universidad. En mis tiempos libres me gusta ver anime o jugar con amigos y pasar el rato, me gusta molestar y hacer bromas. Actualmente en la cuarentena es comer y subimos unos kilitos. 
 ![Foto de perfil](https://github.com/Brayan-Gonzalez-1/Imagenes-Compumovil/blob/master/WhatsApp%20Image%202020-08-18%20at%208.16.07%20PM.jpeg)
 # Brayan González
 ![Foto de perfil](https://github.com/Brayan-Gonzalez-1/Imagenes-Compumovil/blob/master/Foto%20de%20perfil.png)

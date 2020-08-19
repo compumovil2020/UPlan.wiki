@@ -18,6 +18,8 @@ Actualmente estoy en el 8vo semestre de ingenieria de sistemas de la Pontificia 
 Me gustan los idiomas, hablo español, ingles, frances y estoy estudiando japones.
 Me gusta la lectura y siempre he pensado que los libros son un mundo fantastico en el cual uno puede descansar o pasar su tiempo libre.
 # Camilo Ruiz
+![Foto de perfil](https://github.com/Brayan-Gonzalez-1/Imagenes-Compumovil/blob/master/WhatsApp%20Image%202020-08-18%20at%208.31.42%20PM.jpeg)
+
 Nací en Bogotá el 28 de marzo de 1999.
 Tengo dos hermanos: mi hermano tiene una empresa de desarrollo web y mi hermana es diseñadora gráfica. 
 Estudie en el Liceo de Cervantes Norte en Bogotá.

@@ -4,3 +4,10 @@ Somos un grupo de estudiantes de ingenieria de sistemas de la Pontificia Univers
 
 # UPlan
 UPlan es una aplicación movil, desarrollada en Android, que tiene como objetivo mostrar diferentes eventos que se encuentren en la ciudad. En esta aplicación usted podra crear y asistir a eventos que le puedan interesar. Con este fin UPlan procura tener una interfaz grafica de buena calidad y que se pueda usar de forma intuitiva para cada usuario. 
+
+# Diagrama de casos de uso
+[Diagrama de casos de uso](https://github.com/compumovil2020/UPlan/wiki/Diagrama-de-Casos-de-Uso)
+# Diagrama de clases
+[Diagrama de clases](https://github.com/compumovil2020/UPlan/wiki/Diagrama-de-clases)
+# Equipo de trabajo
+[Equipo de trabajo](https://github.com/compumovil2020/UPlan/wiki/Equipo-de-trabajo)

@@ -7,7 +7,7 @@ Soy apasionado por la música, lo que llamarían como melomano, llevando un hobb
 Nací en la ciudad de Bogotá el 25 de Marzo del 2000, ciudad en la cual también resido actualmente, vivo con mis padres y mi hermana. En cuento a mis estudios curse mi primaria y bachillerato en el Colegio San Viator en la ciudad de Bogotá y actualmente6me encuentro cursando octavo semestre de ingenieria de sistemas en la Pontificia Universidad Javeriana y quiero hace enfasis en los temas de redes y sistelas distribuidos tanto como en construcción de software, actualmente hablo español e inglés.
 # Camilo Moreno
 # Brayan González
-
+![Foto de perfil](https://github.com/Brayan-Gonzalez-1/Imagenes-Compumovil/blob/master/Foto%20de%20perfil.png)
 Nací en Bogotá el 25 de junio de 1999.
 Tengo dos hermanos: uno de mis hermanos trabaja en una empresa multinacional de logistica y mi otro hermano es un psicologo que trabaja en la Universidad Católica de Colombia.
 Actualmente estoy en el 8vo semestre de ingenieria de sistemas de la Pontificia Universidad Javeriana.

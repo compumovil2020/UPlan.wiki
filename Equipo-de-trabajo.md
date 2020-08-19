@@ -1,4 +1,8 @@
 # Diego Gomez
+Nací en Bogotá el 22 de septiembre de 1999.
+Toda mi familia es proveniente de Boyacá siendo yo el único nacido en la capital. Soy de una familia de ingenieros, mis padres ambos siendo ingenieros de minas y mi hermano mayor ingeniero industrial. 
+Hoy en día soy estudiante estoy en octavo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana.
+Soy apasionado por la música, lo que llamarían como melomano, llevando un hobbie de productor musical por varios años siendo este uno de las razones por las cuales decidí estudiar ingeniería de sistemas, para poder descubrir que esta detrás de todo este software usado en el desarrollo de la producción de una canción. 
 # Juan Castañeda
 # Camilo Moreno
 # Brayan González

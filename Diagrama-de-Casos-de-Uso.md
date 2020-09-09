@@ -1,1 +1,1 @@
-![](https://github.com/Brayan-Gonzalez-1/Imagenes-Compumovil/blob/master/WhatsApp%20Image%202020-08-18%20at%206.56.29%20PM.jpeg)
+![Diagrama CU Uplan](https://github.com/JuanCastaneda2/CompuMovil/blob/master/CU_UPlan.jpg)

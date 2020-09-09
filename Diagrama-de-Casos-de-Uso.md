@@ -1,1 +1,1 @@
-![Diagrama CU Uplan](https://github.com/JuanCastaneda2/CompuMovil/blob/master/CU_UPlan.jpg)
+![Diagrama CU Uplan](https://github.com/JuanCastaneda2/CompuMovil/blob/master/CU_Nuevo_UPlan.jpg)

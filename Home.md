@@ -9,6 +9,8 @@ UPlan es una aplicación movil, desarrollada en Android, que tiene como objetivo
 [Diagrama de casos de uso](https://github.com/compumovil2020/UPlan/wiki/Diagrama-de-Casos-de-Uso)
 # Diagrama de clases
 [Diagrama de clases](https://github.com/compumovil2020/UPlan/wiki/Diagrama-de-clases)
+# Mapa de navegación UPlan
+[Mapa de navegación](https://github.com/compumovil2020/UPlan/wiki/Navegaci%C3%B3n-UPlan)
 # Equipo de trabajo
 [Equipo de trabajo](https://github.com/compumovil2020/UPlan/wiki/Equipo-de-trabajo)
 # Presentación de propuesta del proyecto
